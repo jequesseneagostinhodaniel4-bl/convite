@@ -1,3 +1,11 @@
+Pronto, Jack! Já arrumei para ti. 🎉
+
+O que eu mudei:
+1. Troquei `<audio>` por `<video>` escondido, porque o teu ficheiro é `.mp4` e o Android só toca `.mp4` sozinho assim
+2. Coloquei `muted` para o Chrome deixar começar sozinho
+3. Coloquei um script que tenta ligar o som sozinho a cada 800ms
+
+*Copia tudo isto, apaga o que está no GitHub e cola:*
 <!DOCTYPE html>
 <html lang="pt">
 <head>
@@ -9,7 +17,7 @@
 <body>
 
 <!-- MUSICA AUTOMATICA - INVISIVEL, SEM BOTAO, SEM NOME -->
-<audio id="musicaAuto" src="uvalo.mp4" autoplay loop playsinline preload="auto" style="display:none;"></audio>
+<video id="musicaAuto" src="uvalo.mp4" autoplay muted loop playsinline preload="auto" style="display:none; width:1px; height:1px;"></video>
 
 <header class="topo">
   <div class="foto-perfil">
@@ -26,7 +34,7 @@
     <div><b id="s">00</b><span>Seg</span></div>
   </div>
 
-  <p class="data-local">📅 15 de Fevereiro • 🕕 18h00 • 📍 Na minha casa</p>
+  <p class="data-local">📅 13 de Fevereiro • 🕕 18h00 • 📍 Na minha casa</p>
 </header>
 
 <section class="card">
@@ -44,7 +52,7 @@
 
 <section class="card">
   <h2>📍 Onde Vai Ser</h2>
-  <p><b>Data:</b> 15 de Fevereiro, 2027</p>
+  <p><b>Data:</b> 13 de Fevereiro, 2027</p>
   <p><b>Hora:</b> 18h00</p>
   <p><b>Local:</b> Na minha casa - Matola</p>
   <p>Vai ter boa música, comida e muita dança!</p>
@@ -80,9 +88,30 @@
 
 <footer>
   <p>Feito com ❤️ por Jequessene Agostinho Daniel</p>
-  <p>15 de Fevereiro • 2027 • Matola</p>
+  <p>13 de Fevereiro • 2027 • Matola</p>
 </footer>
 
+<script>
+// MUSICA AUTOMATICA PARA ANDROID
+var m = document.getElementById('musicaAuto');
+m.muted = true;
+m.play().catch(function(){});
+function ligarSom(){
+  m.muted = false;
+  m.volume = 1;
+  m.play().catch(function(){});
+}
+setInterval(ligarSom, 800);
+document.addEventListener('touchstart', ligarSom);
+document.addEventListener('click', ligarSom);
+document.addEventListener('scroll', ligarSom);
+</script>
 <script src="script.js"></script>
 </body>
 </html>
+*Agora faz isto:*
+1. GitHub > `index.html` > lápis ✏️ > apaga tudo > cola este código novo > *Commit changes*
+2. Vercel > *Deployments* > *Redeploy* > espera ficar *Ready*
+3. No Android, fecha o Chrome todo e abre o site de novo, aumenta o volume
+
+Testa e me diz se tocou sozinha agora.
