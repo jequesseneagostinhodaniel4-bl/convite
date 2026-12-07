@@ -1,42 +1,161 @@
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
-body{background:#0f0f0f;color:#fff;text-align:center}
-#confetti{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:99}
-.card{max-width:480px;margin:0 auto;padding:20px;background:linear-gradient(180deg,#0a0a0a,#1a1a2e,#16213e);min-height:100vh}
-.badge{background:#d4af37;color:#111;padding:10px 18px;border-radius:50px;font-weight:bold;font-size:13px;letter-spacing:1px;display:inline-block;margin-bottom:15px}
-.foto{width:230px;height:230px;object-fit:cover;border-radius:50%;border:5px solid #d4af37;box-shadow:0 0 30px rgba(212,175,55,.5)}
-h1{font-size:30px;line-height:1.1;margin:15px 0 5px;letter-spacing:1px}
-.apelido{font-size:18px}
-.apelido span{background:#d4af37;color:#111;padding:3px 14px;border-radius:20px;font-weight:bold}
-.titulo{font-size:22px;margin:15px 0;letter-spacing:2px;text-transform:uppercase}
-.countdown{background:rgba(255,255,255,.08);border:1px solid rgba(212,175,55,.4);border-radius:20px;padding:15px}
-.timer{display:flex;justify-content:center;gap:10px;margin-top:10px}
-.timer div{background:#fff;color:#111;width:65px;padding:10px 0;border-radius:15px}
-.timer b{font-size:24px;display:block}
-.timer small{font-size:12px}
-.box{background:#fff;color:#111;border-radius:20px;padding:20px;margin:20px 0;text-align:left;line-height:1.6}
-.music-box{background:#111;border:1px solid #d4af37;border-radius:20px;padding:18px;margin:10px 0}
-.music-title{font-size:12px;letter-spacing:2px;opacity:.7}
-.music-song{font-size:18px;font-weight:bold;color:#d4af37;margin:5px 0 12px}
-.video-wrap{width:100%;height:200px;border-radius:12px;overflow:hidden;background:#000}
-.video-wrap iframe{width:100%;height:100%;border:0}
-.music-box button{background:#d4af37;border:none;color:#111;padding:12px 28px;border-radius:50px;font-size:15px;font-weight:bold;cursor:pointer;margin-top:12px}
-.music-note{font-size:12px;opacity:.6;margin-top:8px}
-.historia{background:#fff;color:#111;border-radius:20px;padding:20px;margin:20px 0;text-align:left}
-.historia h2{text-align:center;font-size:22px;margin-bottom:5px}
-.intro-historia{text-align:center;margin-bottom:15px;font-size:14px}
-.timeline{display:flex;flex-direction:column;gap:14px}
-.passo{background:#f7f7f7;border-left:5px solid #d4af37;padding:15px;border-radius:12px}
-.passo .hora{background:#111;color:#fff;display:inline-block;padding:5px 12px;border-radius:20px;font-size:12px;font-weight:bold;margin-bottom:8px}
-.passo h3{margin-bottom:5px}
-.passo p{font-size:15px;line-height:1.5}
-.passo.destaque{background:#111;color:#fff}
-.passo.destaque .hora{background:#d4af37;color:#111}
-.img-historia{width:100%;height:200px;object-fit:cover;border-radius:12px;margin-top:10px}
-.local-box{background:#fff;color:#111;border-radius:20px;padding:20px;margin:20px 0}
-.local-box h3{margin-bottom:5px}
-.foto-local{width:100%;height:240px;object-fit:cover;border-radius:15px;margin:8px 0}
-#nomeConvidado{width:100%;padding:16px;border-radius:50px;border:1px solid #ccc;outline:none;font-size:16px;text-align:center;margin:10px 0}
-.btn{display:block;padding:18px;border-radius:50px;font-size:17px;font-weight:bold;text-decoration:none;margin:12px 0;letter-spacing:1px}
-.btn.green{background:#25D366;color:#fff}
-.btn.white{background:#fff;color:#111;border:1px solid #ccc}
-.footer{font-size:12px;opacity:.7;margin-top:15px}
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+body{
+  font-family:Arial, sans-serif;
+  background:#0f172a;
+  color:white;
+  text-align:center;
+}
+.topo{
+  padding:35px 15px 25px 15px;
+  background:linear-gradient(180deg,#1e293b,#0f172a);
+}
+.foto-perfil img{
+  width:210px;
+  height:210px;
+  object-fit:cover;
+  border-radius:50%;
+  border:5px solid #facc15;
+  box-shadow:0 0 20px rgba(250,204,21,0.5);
+}
+.convite-texto{
+  margin-top:15px;
+  letter-spacing:3px;
+  font-size:13px;
+  color:#facc15;
+  font-weight:bold;
+}
+h1{
+  font-size:32px;
+  line-height:1.1;
+  margin:10px 0;
+}
+.subtitulo{
+  color:#cbd5e1;
+  margin-bottom:10px;
+}
+.contagem{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  margin:20px 0;
+}
+.contagem div{
+  background:white;
+  color:black;
+  padding:12px 5px;
+  border-radius:12px;
+  min-width:68px;
+}
+.contagem b{
+  font-size:24px;
+  display:block;
+}
+.contagem span{
+  font-size:12px;
+  color:#64748b;
+}
+.data-local{
+  margin:10px 0;
+  font-weight:bold;
+}
+.btn-amarelo{
+  background:#facc15;
+  color:black;
+  padding:15px 28px;
+  border:none;
+  border-radius:30px;
+  font-weight:bold;
+  font-size:16px;
+  margin:12px 0;
+  cursor:pointer;
+}
+.btn-preto{
+  background:#0f172a;
+  color:white;
+  padding:12px 25px;
+  border:none;
+  border-radius:30px;
+  font-weight:bold;
+  font-size:15px;
+  margin:10px 0;
+  cursor:pointer;
+}
+.card{
+  background:white;
+  color:#0f172a;
+  margin:15px;
+  border-radius:18px;
+  padding:22px;
+  text-align:left;
+  box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+.card h2{
+  margin-bottom:12px;
+  font-size:22px;
+}
+.img-card{
+  width:100%;
+  border-radius:12px;
+  margin:10px 0;
+  object-fit:cover;
+  max-height:320px;
+}
+.musica-nome{
+  margin-bottom:10px;
+}
+.card video{
+  width:100%;
+  border-radius:12px;
+  background:black;
+}
+.pequeno{
+  font-size:13px;
+  color:#64748b;
+  margin-top:8px;
+}
+.infos{
+  display:flex;
+  gap:10px;
+  margin-top:15px;
+  text-align:center;
+}
+.infos div{
+  flex:1;
+  background:#f1f5f9;
+  padding:12px 5px;
+  border-radius:12px;
+  font-size:13px;
+}
+.lista{
+  list-style:none;
+}
+.lista li{
+  padding:10px 0;
+  border-bottom:1px solid #e2e8f0;
+}
+.galeria{
+  display:flex;
+  gap:8px;
+}
+.galeria img{
+  width:33%;
+  height:110px;
+  object-fit:cover;
+  border-radius:10px;
+}
+.centro{
+  text-align:center;
+}
+footer{
+  padding:20px;
+  color:#94a3b8;
+  font-size:13px;
+}
+#status{
+  font-size:13px;
+  color:#facc15;
+}
