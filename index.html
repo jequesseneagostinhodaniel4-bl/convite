@@ -8,6 +8,9 @@
 </head>
 <body>
 
+<!-- MUSICA AUTOMATICA - INVISIVEL, SEM BOTAO, SEM NOME -->
+<audio id="musicaAuto" src="uvalo.mp4" autoplay loop playsinline preload="auto" style="display:none;"></audio>
+
 <header class="topo">
   <div class="foto-perfil">
     <img src="img/minha-foto.jpg" onerror="this.src='img/local1.jpg'; this.onerror=null;" alt="Jequessene">
@@ -24,22 +27,11 @@
   </div>
 
   <p class="data-local">📅 15 de Fevereiro • 🕕 18h00 • 📍 Na minha casa</p>
-  <button class="btn-amarelo" onclick="tocar()">▶️ TOCAR MÚSICA - uValo</button>
-  <p id="status">Clica para tocar a nossa música</p>
 </header>
 
 <section class="card">
-  <h2>🎶 Nossa Música</h2>
-  <p><b>uValo</b> - Jazzworx, Thukuthela & Babalwa M ft. Dlala Thukzin</p>
-  <!-- AGORA É AUDIO, NÃO VIDEO -->
-  <audio id="musica" src="uvalo.mp4" controls style="width:100%; margin:10px 0;"></audio>
-  <button class="btn-amarelo" onclick="tocar()">▶️ Tocar / Pausar</button>
-  <p class="pequeno">Se não tocar, clica no Play do leitor acima 🔊</p>
-</section>
-
-<section class="card">
   <h2>👋 Sobre Mim</h2>
-  <img src="img/minha-foto.jpg" onerror="this.src='img/local1.jpg'; this.onerror=null;" class="img-card">
+  <img src="img/minha-foto.jpg" onerror="this.src='img/local1.jpg'; this.onerror=null;" class="img-pequena" alt="Jequessene">
   <p>Olá! Eu sou o <b>Jequessene Agostinho Daniel</b>.</p>
   <p>Este ano quero celebrar o meu aniversário com as pessoas que mais gosto. Vai ter música, dança, comida e muita alegria!</p>
   <p>Não faltes, a tua presença é o melhor presente! 🎁</p>
@@ -52,18 +44,44 @@
 
 <section class="card">
   <h2>📍 Onde Vai Ser</h2>
-  <img src="img/local1.jpg" class="img-card">
   <p><b>Data:</b> 15 de Fevereiro, 2027</p>
   <p><b>Hora:</b> 18h00</p>
   <p><b>Local:</b> Na minha casa - Matola</p>
+  <p>Vai ter boa música, comida e muita dança!</p>
+  <a href="https://maps.google.com/?q=Matola" target="_blank"><button class="btn-preto">📍 Ver no Mapa</button></a>
+</section>
+
+<section class="card">
+  <h2>🎁 O Que Vai Ter</h2>
+  <ul class="lista">
+    <li>🎶 Música - uValo & Amapiano</li>
+    <li>💃 Muita Dança</li>
+    <li>🍖 Comida & Bebida</li>
+    <li>🎂 Bolo de Aniversário</li>
+    <li>📸 Fotos & Vídeos</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>📸 Momentos</h2>
+  <div class="galeria">
+    <img src="img/minha-foto.jpg" onerror="this.style.display='none'" alt="Foto 1">
+    <img src="img/local1.jpg" onerror="this.style.display='none'" alt="Foto 2">
+    <img src="img/local2.jpg" onerror="this.style.display='none'" alt="Foto 3">
+  </div>
 </section>
 
 <section class="card centro">
   <h2>✅ Confirmar Presença</h2>
-  <a href="https://wa.me/258840000000?text=Ol%C3%A1%20Jequessene%2C%20vou%20estar%20no%20teu%20anivers%C3%A1rio!"><button class="btn-amarelo">Confirmar no WhatsApp 💚</button></a>
+  <p>Confirma já para eu saber quantas pessoas vêm!</p>
+  <p style="margin:10px 0;">Vais vir? Não faltes!</p>
+  <a href="https://wa.me/258840000000?text=Ol%C3%A1%20Jequessene%2C%20vou%20estar%20no%20teu%20anivers%C3%A1rio%20dia%2015%20de%20Fevereiro!"><button class="btn-amarelo">Confirmar no WhatsApp 💚</button></a>
 </section>
 
-<footer><p>Feito com ❤️ por Jequessene - 15 de Fevereiro</p></footer>
+<footer>
+  <p>Feito com ❤️ por Jequessene Agostinho Daniel</p>
+  <p>15 de Fevereiro • 2027 • Matola</p>
+</footer>
 
 <script src="script.js"></script>
 </body>
