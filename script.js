@@ -1,5 +1,5 @@
 // CONTAGEM PARA 15 FEVEREIRO 2027 18:00
-var dataFim = new Date('2027-02-15T18:00:00').getTime();
+var dataFim = new Date('2027-02-13T18:00:00').getTime();
 
 function atualizarContagem(){
   var agora = new Date().getTime();
