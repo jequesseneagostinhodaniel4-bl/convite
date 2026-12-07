@@ -1,4 +1,4 @@
-// CONTAGEM PARA 15 FEVEREIRO 2027 18:00
+// CONTAGEM PARA 13 FEVEREIRO 2027 18:00
 var dataFim = new Date('2027-02-13T18:00:00').getTime();
 
 function atualizarContagem(){
