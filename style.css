@@ -20,6 +20,7 @@ body{
   border-radius:50%;
   border:5px solid #facc15;
   box-shadow:0 0 20px rgba(250,204,21,0.5);
+  background:#1e293b;
 }
 .convite-texto{
   margin-top:15px;
@@ -103,9 +104,15 @@ h1{
   margin:10px 0;
   object-fit:cover;
   max-height:320px;
+  background:#e2e8f0;
+  min-height:200px;
 }
 .musica-nome{
   margin-bottom:10px;
+}
+.card audio{
+  width:100%;
+  margin:10px 0;
 }
 .card video{
   width:100%;
@@ -146,6 +153,7 @@ h1{
   height:110px;
   object-fit:cover;
   border-radius:10px;
+  background:#e2e8f0;
 }
 .centro{
   text-align:center;
