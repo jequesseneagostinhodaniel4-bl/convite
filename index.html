@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Convite de Aniversario - Jack</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="confetti"></canvas>
+
+<div class="card">
+  <div class="badge">VOCE E ESPECIAL PARA MIM</div>
+
+  <img class="foto" src="img/minha-foto.jpg" alt="Jack">
+  
+  <h1>JEQUESSENE<br>AGOSTINHO DANIEL</h1>
+  <div class="apelido">Mais conhecido por <span>JACK</span></div>
+  <p class="titulo">Convite de Aniversario</p>
+
+  <div class="countdown">
+    <p>Faltam para a festa:</p>
+    <div class="timer">
+      <div><b id="dias">00</b><small>Dias</small></div>
+      <div><b id="horas">00</b><small>Horas</small></div>
+      <div><b id="min">00</b><small>Min</small></div>
+      <div><b id="seg">00</b><small>Seg</small></div>
+    </div>
+  </div>
+
+  <div class="box">
+    <p>Venho por este meio convidar-te para o meu aniversario.</p>
+    <p>Seria no dia <b>7 de Fevereiro</b>, mas como cai no meio da semana, <b>passamos para dia 15 de Fevereiro</b> para celebrarmos a vontade.</p>
+    <p><b>Data:</b> 15 de Fevereiro<br>
+       <b>Hora:</b> 18h00<br>
+       <b>Local:</b> Na minha casa</p>
+    <p>Se recebeste este convite, e porque es muito especial para mim. Vem celebrar comigo.</p>
+  </div>
+
+  <div class="music-box">
+    <p class="music-title">A TOCAR AGORA:</p>
+    <p class="music-song">UVALO - Dlala Thukzin ft Jazzwrld</p>
+    <div class="video-wrap">
+      <iframe id="youtubePlayer" src="https://www.youtube.com/embed/Sc-4GHzrhHY?autoplay=1&mute=1&loop=1&playlist=Sc-4GHzrhHY&playsinline=1" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+    </div>
+    <button id="btnMusica">Pausar Musica</button>
+    <p class="music-note">Se a musica nao tiver som, clica em Pausar e depois em Tocar. E o bloqueio do navegador.</p>
+  </div>
+
+  <div class="historia">
+    <h2>Como Vai Ser A Festa</h2>
+    <p class="intro-historia">Nao e so um aniversario, e uma noite para lembrar.</p>
+    <div class="timeline">
+      <div class="passo">
+        <div class="hora">18h00 - Chegada</div>
+        <h3>Boas-vindas</h3>
+        <p>Chegada, recepcao do Jack, musica Amapiano e foto de entrada.</p>
+      </div>
+      <div class="passo">
+        <div class="hora">19h00 - Piscina</div>
+        <h3>Piscina e Sunset Night</h3>
+        <p>Abertura da piscina com luzes azuis, ambiente de noite e boa conversa. Traz fato de banho.</p>
+        <img src="img/local1.jpg" class="img-historia">
+      </div>
+      <div class="passo">
+        <div class="hora">20h00 - Jantar</div>
+        <h3>Comida e Bebida</h3>
+        <p>Churrasco, petiscos e bebida fresca a volta da piscina.</p>
+      </div>
+      <div class="passo">
+        <div class="hora">21h00 - Bolo</div>
+        <h3>Parabens</h3>
+        <p>Vamos cantar os parabens, cortar o bolo e celebrar juntos.</p>
+      </div>
+      <div class="passo destaque">
+        <div class="hora">22h00 ate tarde</div>
+        <h3>Amapiano Ate Amanhecer</h3>
+        <p>Piscina iluminada de azul, danca e Amapiano com Uvalo e outros hits.</p>
+        <img src="img/local2.jpg" class="img-historia">
+        <p><b>Traz:</b> Fato de banho, toalha, roupa leve e boa energia.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="local-box">
+    <h3>Onde Vai Ser</h3>
+    <p>Na minha casa - piscina com luz azul, como nas fotos.</p>
+    <img class="foto-local" src="img/local1.jpg">
+    <img class="foto-local" src="img/local2.jpg">
+  </div>
+
+  <input type="text" id="nomeConvidado" placeholder="Escreve o teu nome aqui...">
+  <a class="btn green" id="btnConfirmar" href="#">CONFIRMAR PRESENCA</a>
+  <a class="btn white" id="btnNaoVou" href="#">NAO VOU CONSEGUIR IR</a>
+  <p class="footer">Jack | WhatsApp 86 515 5941 | 15 de Fevereiro as 18h</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
