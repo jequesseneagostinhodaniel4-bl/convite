@@ -107,8 +107,15 @@ h1{
   background:#e2e8f0;
   min-height:200px;
 }
-.musica-nome{
-  margin-bottom:10px;
+/* FOTO PEQUENA - SOBRE MIM */
+.img-pequena{
+  width:180px;
+  height:180px;
+  object-fit:cover;
+  border-radius:50%;
+  border:4px solid #facc15;
+  display:block;
+  margin:10px auto;
 }
 .card audio{
   width:100%;
